@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Create a New Account</title>
+<style>
+    body {
+        font-family: Arial, Helvetica, sans-serif;
+        background: #fbfdff;
+    }
+
+    .signup-box {
+        width: 380px;
+        background: #fff;
+        margin: 50px auto;
+        padding: 20px;
+        border-radius: 8px;
+        box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+
+    .signup-box h2 {
+        margin: 0;
+        font-size: 26px;
+    }
+
+    .signup-box p {
+        color: #657181;
+        margin: 5px 0 15px;
+    }
+
+    .row {
+        display: flex;
+        gap: 10px;
+        margin-bottom: 10px;
+    }
+
+    input, select {
+        width: 100%;
+        padding: 10px;
+        border: 1px solid white;
+        border-radius: 5px;
+        font-size: 14px;
+    }
+
+    label {
+        font-size: 12px;
+        color: #606770;
+        margin-top: 10px;
+        display: block;
+    }
+
+    .gender {
+        display: flex;
+        gap: 10px;
+        margin-bottom: 10px;
+    }
+
+    .gender div {
+        flex: 1;
+        border: 1px solid #ccd0d5;
+        border-radius: 5px;
+        padding: 8px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        font-size: 14px;
+    }
+
+    .info {
+        font-size: 11px;
+        color: #777;
+        margin: 10px 0;
+    }
+
+    .signup-btn {
+        width: 100%;
+        background: #00a400;
+        color: white;
+        border: none;
+        padding: 12px;
+        font-size: 18px;
+        font-weight: bold;
+        border-radius: 6px;
+        cursor: pointer;
+    }
+
+    .login {
+        text-align: center;
+        margin-top: 15px;
+    }
+
+    .login a {
+        color: #1877f2;
+        text-decoration: none;
+        font-size: 14px;
+    }
+</style>
+</head>
+<body>
+
+<div class="signup-box">
+    <h2>Create a new account</h2>
+    <p>It's quick and easy.</p>
+
+    <div class="row">
+        <input type="text" placeholder="First name">
+        <input type="text" placeholder="Surname">
+    </div>
+
+    <label>Date of birth</label>
+    <div class="row">
+        <select>
+            <option>29</option>
+        </select>
+        <select>
+            <option>Jan</option>
+        </select>
+        <select>
+            <option>2026</option>
+        </select>
+    </div>
+
+    <label>Gender</label>
+    <div class="gender">
+        <div>Female <input type="radio" name="gender"></div>
+        <div>Male <input type="radio" name="gender"></div>
+        <div>Custom <input type="radio" name="gender"></div>
+    </div>
+
+    <input type="text" placeholder="Mobile number or email address">
+    <br><br>
+    <input type="password" placeholder="New password">
+
+    <div class="info">
+        People who use our service may have uploaded your contact information.
+        <br><br>
+        By clicking Sign Up, you agree to our Terms, Privacy Policy and Cookies Policy.
+    </div>
+
+    <button class="signup-btn">Sign up</button>
+
+    <div class="login">
+        <a href="#">Already have an account?</a>
+    </div>
+</div>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+

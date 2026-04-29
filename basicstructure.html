@@ -1,0 +1,47 @@
+<html>
+    <head>
+        <title>JavaScript Syntax Demo</title>
+    </head>
+    <body>
+        <h2>JavaScript Text</h2>
+        <button onclick="runCode()">Click Me</button>
+        <p id="output"></p>
+
+        <script>
+            //Variables
+            let name = "niro";
+            let age = 22;
+
+            //Function
+            function runCode() {
+
+                //Condition
+                let Message;
+                if (age >= 18) {
+                    Message = "Adult";
+                } else {
+                    message = "Child";
+
+                }
+
+                //Array
+                let fruits = ["Apple","Banana","Mango"];
+
+                //object
+                let person = {
+                    name: name,
+                    age: age
+                };
+
+                //output
+                document.getElementById("output").innerHTML =
+                "Name: " + person.name + "<br>" +
+                "Age: " + person.age + "<br>" +
+                "Status: " + Message + "<br>" +
+                "First Fruit: " + fruits [2];
+
+
+            }
+            </script>
+    </body>
+</html>
